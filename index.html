@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpendWise - Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SpendWise</h1>
+        <p>Manage your money wisely!</p>
+    </header>
+
+    <main class="container">
+
+        <section class="budget-section">
+            <h2>Set Your Budget</h2>
+            <input type="number" id="budgetInput"
+                   placeholder="Enter your budget">
+            <button id="budgetBtn">Set Budget</button>
+        </section>
+
+        <section class="dashboard">
+            <div class="card">
+                <h3>Total Budget</h3>
+                <p id="totalBudget">KSh 0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <p id="totalExpenses">KSh 0</p>
+            </div>
+
+            <div class="card">
+                <h3>Remaining Balance</h3>
+                <p id="balance">KSh 0</p>
+            </div>
+        </section>
+
+        <section class="expense-section">
+            <h2>Add an Expense</h2>
+
+            <form id="expenseForm">
+                <input type="text" id="expenseName"
+                       placeholder="Expense name" required>
+
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="Food">Food</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Education">Education</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <input type="number" id="expenseAmount"
+                       placeholder="Amount (KSh)"
+                       min="0.01" step="0.01" required>
+
+                <button type="submit">Add Expense</button>
+            </form>
+        </section>
+
+        <section class="feedback-section">
+            <h2>Budget Status</h2>
+            <p id="budgetStatus">Please set your budget.</p>
+        </section>
+
+        <section class="records-section">
+            <h2>Expense Records</h2>
+            <ul id="expenseList"></ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SpendWise. Manage your money wisely.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
