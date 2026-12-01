@@ -14,7 +14,7 @@ daily expenses.
 
 ## GitHub Repository Information
 Repository Name: SpendWise
-Repository Link: [Paste your GitHub link here]
+Repository Link: [https://github.com/ashatulfirdaus/spendwise-interactive-budgeting-application]
 
 ## Live Netlify Website URL
 https://spendwise-dashboard-if9v.netlify.app/
