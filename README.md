@@ -17,7 +17,7 @@ Repository Name: SpendWise
 Repository Link: [Paste your GitHub link here]
 
 ## Live Netlify Website URL
-[Paste your Netlify website link here]
+https://spendwise-dashboard-if9v.netlify.app/
 
 ## Deployment Process Summary
 The project was uploaded to GitHub and connected
